@@ -1,0 +1,9 @@
+<!--pages/non-heritage/non-heritage.wxml-->
+<view class="container">
+  <view class="heritage-list">
+    <view class="heritage-item" wx:for="{{heritages}}" wx:key="id" bindtap="onTapHeritage" data-id="{{item.id}}">
+      <image src="{{item.image}}" mode="aspectFill"></image>
+      <text>{{item.name}}</text>
+    </view>
+  </view>
+</view>

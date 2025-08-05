@@ -1,0 +1,12 @@
+<!--pages/community/community.wxml-->
+<view class="container">
+  <view class="post-list">
+    <view class="post-item" wx:for="{{posts}}" wx:key="id">
+      <text>{{item.author}}</text>
+      <image src="{{item.image}}" mode="aspectFill"></image>
+      <view class="like-area" bindtap="onLike" data-id="{{item.id}}">
+        <text>{{item.likes}} 赞</text>
+      </view>
+    </view>
+  </view>
+</view>
