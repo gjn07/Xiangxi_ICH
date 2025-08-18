@@ -1,0 +1,45 @@
+
+	/* 应用配色方案：浅色 #f5f1e6，深色 #151d3a */
+page {
+		background-color: #2c3973; /* 浅色背景 */
+}
+.profile-header {
+		display: flex;
+		align-items: center;
+		padding: 20rpx;
+		border-bottom: 1rpx solid #e0d9c5; /* 边框颜色 */
+		background-color: #fff; /* 卡片背景 */
+		box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05); /* 阴影效果 */
+}
+.avatar {
+		width: 100rpx;
+		height: 100rpx;
+		border-radius: 50%;
+		background-color: #f1f1f1;
+}
+.username {
+		flex: 1;
+		margin-left: 20rpx;
+		font-size: 32rpx;
+		color: #151d3a; /* 深色文字 */
+}
+.arrow {
+		width: 40rpx;
+		height: 40rpx;
+}
+.section {
+		padding: 30rpx;
+		border-bottom: 1rpx solid #e0d9c5; /* 边框颜色 */
+		font-size: 28rpx;
+		background-color: #fff; /* 卡片背景 */
+		color: #151d3a; /* 深色文字 */
+		margin-top: 10rpx;
+		box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05); /* 阴影效果 */
+}
+.welcome-text {
+		font-size: 32rpx;
+		color: #151d3a; /* 深色文字 */
+		margin-top: 20rpx;
+		display: block;
+		text-align: center;
+}

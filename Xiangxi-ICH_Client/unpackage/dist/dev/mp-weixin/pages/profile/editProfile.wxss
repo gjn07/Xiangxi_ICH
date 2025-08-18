@@ -1,0 +1,40 @@
+
+	/* 应用配色方案：浅色 #f5f1e6，深色 #f1f8ff */
+page {
+		background-color: #2c3973;
+}
+.form-container {
+		padding: 30rpx;
+}
+.form-item {
+		display: flex;
+		flex-direction: column;
+		margin-bottom: 30rpx;
+}
+.form-item text {
+		color: #f1f8ff;
+		font-size: 28rpx;
+		margin-bottom: 10rpx;
+}
+input, textarea {
+		padding: 20rpx;
+		border: 1rpx solid #e0d9c5;
+		border-radius: 10rpx;
+		background-color: #fff;
+		box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+textarea {
+		min-height: 150rpx;
+}
+button {
+		background-color: #2c3973;
+		border: 1rpx solid #f1f8ff;
+		color: #fff;
+		border-radius: 10rpx;
+		margin-top: 20rpx;
+}
+.logout-btn {
+		background-color: #2c3973;
+		color: #f1f8ff;
+		border: 1rpx solid #f1f8ff;
+}

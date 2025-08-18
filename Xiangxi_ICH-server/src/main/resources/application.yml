@@ -1,13 +1,17 @@
 spring:
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://localhost:3306/big_event
+    url: jdbc:mysql://localhost:3306/xiangxi_ich
     username: root
     password: 123456
   data:
     redis:
       host: localhost
       port: 6379
+  servlet:
+    multipart:
+      max-file-size: 10MB  # 单文件最大限制（10MB）
+      max-request-size: 90MB  # 单次请求所有文件总大小限制（90MB）
 
 mybatis:
   configuration:
@@ -15,3 +19,10 @@ mybatis:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
 server:
   port: 8080
+  address: 192.168.2.194
+
+# 作品图片配置
+work:
+  image:
+    storage-path: D:/DataBase/work/  # 本地存储目录（确保有读写权限）
+    access-url: http://192.168.2.194:8080/work-images/  # 图片访问基础URL

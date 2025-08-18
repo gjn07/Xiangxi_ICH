@@ -1,0 +1,111 @@
+{
+	"pages": [{
+			"path": "pages/heritage/heritage",
+			"style": {
+				"navigationBarTitleText": "非遗青年说"
+			}
+		},
+		{
+			"path": "pages/heritage/skillDetail",
+			"style": {
+				"navigationBarTitleText": "非遗技艺介绍"
+			}
+		},
+		{
+			"path": "pages/heritage/projectDetail",
+			"style": {
+				"navigationBarTitleText": "非遗项目介绍"
+			}
+		},
+		{
+			"path": "pages/diy/diy",
+			"style": {
+				"navigationBarTitleText": "我来做"
+			}
+		},
+		{
+			"path": "pages/community/community",
+			"style": {
+				"navigationBarTitleText": "pai"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/login/register",
+			"style": {
+				"navigationBarTitleText": "注册"
+			}
+		},
+		{
+			"path": "pages/login/forgetPassword",
+			"style": {
+				"navigationBarTitleText": "忘记密码"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/profile/editProfile",
+			"style": {
+				"navigationBarTitleText": "编辑资料"
+			}
+		},
+		{
+			"path": "pages/profile/myWorks",
+			"style": {
+				"navigationBarTitleText": "我的作品"
+			}
+		},
+		{
+			"path": "pages/profile/myFriends",
+			"style": {
+				"navigationBarTitleText": "我的好友"
+			}
+		}
+	],
+	"tabBar": {
+		"color": "#666",
+		"selectedColor": "#ff0000",
+		"list": [{
+				"pagePath": "pages/heritage/heritage",
+				"text": "非遗青年说",
+				"iconPath": "static/tabbar/heritage.png",
+				"selectedIconPath": "static/tabbar/heritage.png"
+			},
+			{
+				"pagePath": "pages/diy/diy",
+				"text": "我来做",
+				"iconPath": "static/tabbar/diy.png",
+				"selectedIconPath": "static/tabbar/diy.png"
+			},
+			{
+				"pagePath": "pages/community/community",
+				"text": "pai",
+				"iconPath": "static/tabbar/community.png",
+				"selectedIconPath": "static/tabbar/community.png"
+			},
+			{
+				"pagePath": "pages/profile/profile",
+				"text": "我的",
+				"iconPath": "static/tabbar/profile.png",
+				"selectedIconPath": "static/tabbar/profile.png"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

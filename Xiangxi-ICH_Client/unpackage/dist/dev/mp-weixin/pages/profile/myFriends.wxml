@@ -1,0 +1,1 @@
+<view class="page"><view class="header"><text class="title">我的好友</text></view><view class="friends-list"><view wx:for="{{a}}" wx:for-item="friend" wx:key="d" class="friend-item"><image class="avatar" src="{{friend.a}}" mode="aspectFill"></image><view class="friend-info"><text class="username">{{friend.b}}</text><text class="intro">{{friend.c}}</text></view></view></view></view>

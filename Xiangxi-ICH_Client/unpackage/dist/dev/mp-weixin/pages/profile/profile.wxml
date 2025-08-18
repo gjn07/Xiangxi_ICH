@@ -1,0 +1,1 @@
+<view><view class="profile-header"><image class="avatar" src="{{a}}" mode="aspectFill" bindtap="{{b}}"></image><text class="username">{{c}}</text><image class="arrow" src="{{d}}" mode="aspectFit" bindtap="{{e}}"></image></view><view class="section" bindtap="{{f}}"><text>我的作品</text></view><view class="section" bindtap="{{g}}"><text>我的好友</text></view></view>

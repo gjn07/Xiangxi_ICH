@@ -1,0 +1,53 @@
+{
+  "pages": [
+    "pages/heritage/heritage",
+    "pages/heritage/skillDetail",
+    "pages/heritage/projectDetail",
+    "pages/diy/diy",
+    "pages/community/community",
+    "pages/login/login",
+    "pages/login/register",
+    "pages/login/forgetPassword",
+    "pages/profile/profile",
+    "pages/profile/editProfile",
+    "pages/profile/myWorks",
+    "pages/profile/myFriends"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#666",
+    "selectedColor": "#ff0000",
+    "list": [
+      {
+        "pagePath": "pages/heritage/heritage",
+        "text": "非遗青年说",
+        "iconPath": "static/tabbar/heritage.png",
+        "selectedIconPath": "static/tabbar/heritage.png"
+      },
+      {
+        "pagePath": "pages/diy/diy",
+        "text": "我来做",
+        "iconPath": "static/tabbar/diy.png",
+        "selectedIconPath": "static/tabbar/diy.png"
+      },
+      {
+        "pagePath": "pages/community/community",
+        "text": "pai",
+        "iconPath": "static/tabbar/community.png",
+        "selectedIconPath": "static/tabbar/community.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "static/tabbar/profile.png",
+        "selectedIconPath": "static/tabbar/profile.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}
